@@ -1,4 +1,4 @@
-We hebben duidelijke Server Regels opgesteld in Tilburg Roleplay! Het staffteam handhaaft super streng op deze regels en daarom kunnen er hevige sancties aan zitten als jij je niet aan de server-regels houdt.
+We hebben duidelijke Server Regels opgesteld in Avantis Roleplay! Het staffteam handhaaft super streng op deze regels en daarom kunnen er hevige sancties aan zitten als jij je niet aan de server-regels houdt.
 
 
 De straffen zijn onderverdeeld in zeven categorieën:
